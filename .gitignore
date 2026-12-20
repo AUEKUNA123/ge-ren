@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Blender / 插件打包产物
+*.zip
+dist/
+build/
+*.blend1
+*.blend2
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 本地测试输出
+/tmp/
+*.log

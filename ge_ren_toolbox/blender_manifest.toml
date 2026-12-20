@@ -1,0 +1,23 @@
+schema_version = "1.0.0"
+
+# Extension 标识：必须是合法的小写标识符，且与打包后的文件夹同名
+id = "ge_ren_toolbox"
+version = "0.1.0"
+name = "Ge Ren Toolbox"
+tagline = "A structured skeleton for building your own Blender tools"
+maintainer = "AUEKUNA123"
+type = "add-on"
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+# 插件若要读写磁盘，需要在这里声明；Blender 会在安装时提示用户。
+# files = "Read and write project files"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.pyc",
+  "*.zip",
+  ".git/",
+]
